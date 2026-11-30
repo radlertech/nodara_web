@@ -1,11 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 192 192">
-  <rect width="192" height="192" rx="40" fill="#071d1d"/>
-  <defs>
-    <linearGradient id="a" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0c9866"/><stop offset="1" stop-color="#17d38e"/></linearGradient>
-    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1fa88b"/><stop offset="1" stop-color="#087364"/></linearGradient>
-  </defs>
-  <g transform="translate(25 38) scale(3.4)">
-    <path d="M2 27.2 12.2 6.8c2.2-4.4 7.3-4.4 9.5 0L32 27.2c1.6 3.2-.7 6.8-4.2 6.8-1.8 0-3.4-1-4.2-2.5L17 18.4l-6.6 13.1C8.2 35.9 0 32.5 2 27.2Z" fill="url(#a)"/>
-    <path d="M20.3 7.1 25 16.5l5.3-10.2c2.2-4.2 8.1-4.1 10.1.2.7 1.6.7 3.3-.1 4.8L30 31.2c-2.2 4.2-7.2 4.2-9.4 0l-5-9.8 4.7-14.3Z" fill="url(#b)" opacity=".95"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 340 340" fill="none">
+  <rect width="340" height="340" fill="#090E1B"/>
+  <g fill="#0047AB" stroke="#0047AB" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M187 40 267 84M289 112v114M267 254l-80 38M153 292l-80-38M51 226V112M73 84l80-44" stroke-width="9"/>
+    <circle cx="170" cy="28" r="24" stroke="none"/>
+    <circle cx="289" cy="91" r="24" stroke="none"/>
+    <circle cx="289" cy="247" r="24" stroke="none"/>
+    <circle cx="170" cy="310" r="24" stroke="none"/>
+    <circle cx="51" cy="247" r="24" stroke="none"/>
+    <circle cx="51" cy="91" r="24" stroke="none"/>
   </g>
+  <path fill="#090E1B" d="M170 66c7 0 13 2 19 5l53 30c10 6 15 15 15 26v86c0 11-5 20-15 26l-53 30c-12 7-24 7-36 0l-53-30c-10-6-15-15-15-26v-86c0-11 5-20 15-26l53-30c6-3 10-5 17-5Z"/>
+  <path d="M127 219V122l86 97V122" stroke="#fff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

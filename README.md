@@ -25,6 +25,10 @@ The contributor installation path is centered on the `opengpu` command. The inst
 - Build, watch, serve, and smoke-test scripts for the generated static site.
 - Media assets used by the site, including responsive WebP variants, the Nodara mark, and favicon.
 
+## Brand source
+
+The logo and favicon in `media/nodara-logo.svg` and `media/nodara-icon.svg` mirror Nodara Chat's `frontend/public/nodara-logo.svg` and `frontend/public/icon.svg`. The site uses Inter. Dark pages use the Chat palette (`#090e1b` canvas, `#0e1524` surface, `#83aaff` accent); the docs and release pages use its light palette (`#f7f9fd` canvas, white surface, `#0047ab` accent).
+
 ## Project Structure
 
 ```text
